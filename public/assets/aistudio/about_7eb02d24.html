@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeCraft — О нас</title>
+    <script src="https://tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen">
+
+    <header class="bg-white border-b border-slate-200 p-4 md:p-6">
+        <div class="container mx-auto flex flex-col sm:flex-row justify-between items-center gap-4">
+            <span class="text-xl xl:text-2xl font-bold text-blue-600">CodeCraft Academy</span>
+            <nav class="flex flex-wrap justify-center gap-2 sm:gap-4">
+                <a href="index.html" class="px-3 py-2 rounded-lg text-slate-700 hover:bg-blue-50">Главная</a>
+                <a href="courses.html" class="px-3 py-2 rounded-lg text-slate-700 hover:bg-blue-50">Курсы</a>
+                <a href="schedule.html" class="px-3 py-2 rounded-lg text-slate-700 hover:bg-blue-50">Расписание</a>
+                <a href="about.html" class="px-3 py-2 rounded-lg bg-blue-600 text-white font-medium">О нас</a>
+                <a href="contacts.html" class="px-3 py-2 rounded-lg text-slate-700 hover:bg-blue-50">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4 md:p-6 lg:p-8 2xl:max-w-7xl flex-grow">
+        <h1 class="text-2xl sm:text-3xl font-bold mb-6">Команда преподавателей</h1>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <section class="md:col-span-2 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <article class="bg-white p-6 rounded-xl border border-slate-200">
+                    <img src="https://placehold.co" alt="Алексей Смирнов" class="w-full rounded-lg mb-4">
+                    <h3 class="text-lg font-bold mb-1">Алексей Смирнов</h3>
+                    <p class="text-sm text-blue-600 font-medium mb-2">Senior .NET Architect</p>
+                    <p class="text-slate-600">Опыт коммерческой разработки 9 лет, выпустил более 300 студентов.</p>
+                </article>
+
+                <article class="bg-white p-6 rounded-xl border border-slate-200">
+                    <img src="https://placehold.co" alt="Мария Волкова" class="w-full rounded-lg mb-4">
+                    <h3 class="text-lg font-bold mb-1">Мария Волкова</h3>
+                    <p class="text-sm text-emerald-600 font-medium mb-2">Lead Frontend & UX Engineer</p>
+                    <p class="text-slate-600">Специализируется на проектировании интерфейсов и современных CSS-фреймворках.</p>
+                </article>
+            </section>
+
+            <aside class="bg-white p-6 rounded-xl border border-slate-200 h-fit">
+                <h3 class="text-lg font-bold mb-3">Стать наставником</h3>
+                <form class="space-y-3">
+                    <input type="text" placeholder="Ваше имя и стек" class="w-full p-2.5 border border-slate-300 rounded-lg" required>
+                    <input type="email" placeholder="Email для связи" class="w-full p-2.5 border border-slate-300 rounded-lg" required>
+                    <button type="submit" class="w-full bg-slate-800 text-white py-2.5 rounded-lg hover:bg-slate-700">Отправить резюме</button>
+                </form>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-slate-200 p-6 mt-10 text-center text-slate-500">
+        <p>© 2026 CodeCraft Academy. Все права защищены.</p>
+    </footer>
+</body>
+</html>
